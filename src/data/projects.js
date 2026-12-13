@@ -1,5 +1,15 @@
+import twoStageInvoiceImage from "../Bilder/2 Stufen_neu.jpeg"
+
 const projectsData = {
   de: [
+    {
+      id: 7,
+      title: "Zweistufige Rechnungsauswertung",
+      description: "Die PDF-Rechnungen werden in zwei Stufen ausgewertet: Zunächst verarbeitet ein lokal ausgeführtes Python-Skript die Dokumente. Anschließend analysiert die Gemini-KI die PDFs über eine API.",
+      image: twoStageInvoiceImage,
+      tags: ["Python", "Gemini API", "PDF", "Automatisierung"],
+      github: "https://github.com/Muhittin-Candan/gemini-pdf-invoice-analyzer/tree/main"
+    },
     {
       id: 1,
       title: "PDF-Rechnungen-Werte-Extrahieren",
@@ -60,6 +70,14 @@ const projectsData = {
     }
   ],
   en: [
+    {
+      id: 7,
+      title: "Two-Stage Invoice Analysis",
+      description: "PDF invoices are processed in two stages: first, a locally run Python script processes the documents. Then, Gemini AI analyzes the PDFs through an API.",
+      image: twoStageInvoiceImage,
+      tags: ["Python", "Gemini API", "PDF", "Automation"],
+      github: "https://github.com/Muhittin-Candan/gemini-pdf-invoice-analyzer/tree/main"
+    },
     {
       id: 1,
       title: "PDF-Invoice-Value-Extractor",
