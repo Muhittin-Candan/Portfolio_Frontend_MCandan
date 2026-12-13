@@ -3,7 +3,7 @@ const projectsData = {
     {
       id: 1,
       title: "PDF-Rechnungen-Werte-Extrahieren",
-      description: "Liest PDF Rechnungen aus und extrahiert die Werte in eine CSV Datei",
+      description: "Liest PDF Mietwagen Fahrten Rechnungen/Quittungen aus und extrahiert die Werte in eine CSV Datei",
       image: "/Bilder/projekt1.png",
       tags: ["Python", "pdfplumber"],
       github: "https://github.com/Muhittin-Candan/PDF-Rechnungen-Werte-Extrahieren-"
@@ -63,7 +63,7 @@ const projectsData = {
     {
       id: 1,
       title: "PDF-Invoice-Value-Extractor",
-      description: "Reads PDF invoices and extracts the values into a CSV file",
+      description: "Reads PDF invoices and receipts for rental car trips and extracts the values into a CSV file",
       image: "/Bilder/projekt1.png",
       tags: ["Python", "pdfplumber"],
       github: "https://github.com/Muhittin-Candan/PDF-Rechnungen-Werte-Extrahieren-"
